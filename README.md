@@ -7,7 +7,7 @@ Kho này chỉ chứa bộ cài và hướng dẫn, không chứa mã nguồn.
 
 - `LabCast-GV-Setup-….exe`: cài trên máy giáo viên (cài trước)
 - `LabCast-HS-Setup-….exe`: cài trên từng máy học sinh
-- `LabCast-Huong-dan-….docx`: hướng dẫn sử dụng
+- [Hướng dẫn sử dụng (PDF)](https://github.com/thanhzell365/LabCast-Tai-ve/releases/latest/download/LabCast-Huong-dan.pdf)
 
 Cần Windows 10 hoặc 11 bản 64-bit. Từ bản 0.20.0, máy giáo viên có Internet sẽ tự báo khi có bản mới.
 
@@ -22,6 +22,6 @@ This repository holds only the installers and guides, not the source code.
 
 - `LabCast-GV-Setup-….exe`: teacher computer (install this first)
 - `LabCast-HS-Setup-….exe`: every student computer
-- `LabCast-User-Guide-….docx`: user guide in English
+- [User guide in English (PDF)](https://github.com/thanhzell365/LabCast-Tai-ve/releases/latest/download/LabCast-User-Guide.pdf)
 
 Requires 64-bit Windows 10 or 11. From version 0.20.0, a teacher computer with Internet tells you when a new version is available.
